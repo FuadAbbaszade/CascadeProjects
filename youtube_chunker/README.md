@@ -2,6 +2,8 @@
 
 A command-line tool that downloads every video in a YouTube channel, splits them into fixed-duration audio chunks, and exports the matching transcript segments. The project is packaged for distribution (``pyproject.toml``) and ships with sensible defaults so it can be checked into GitHub without leaking secrets.
 
+**Author:** Fuad Abbaszada (MERGEN AI)
+
 ## Features
 
 - Resolve channel handles or URLs.
@@ -113,10 +115,6 @@ You can either edit that file (committed to your repo) or override individual fi
 
 - Linting/type checking is not configured; add tools like `ruff` or `mypy` if desired.
 - Tests are not included. Consider adding `pytest` suites for critical flows.
-
-## License
-
-This project is provided as-is without a specific license. Add one if needed.
 
 ## Discovery strategy
 
