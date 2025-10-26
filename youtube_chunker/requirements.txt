@@ -1,0 +1,10 @@
+yt-dlp>=2024.4
+pydub>=0.25
+webvtt-py>=0.4
+requests>=2.31
+# Optional extras for yt-dlp impersonation support
+brotlicffi
+certifi
+pyopenssl
+pycryptodomex
+websockets

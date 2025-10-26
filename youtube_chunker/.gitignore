@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.venv/
+venv/
+ENV/
+
+# IDE / editor
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# Environment / cache
+*.log
+.mypy_cache/
+.pytest_cache/
+.cache/
+
+# Project artifacts
+data/
+temp/
+processed.txt
+*.mp4
+*.wav
+*.jsonl
+*.srt
+*.vtt
+
+# Installer outputs
+build/
+dist/

@@ -1,0 +1,33 @@
+[project]
+name = "youtube-chunker"
+version = "0.2.0"
+description = "Download YouTube channel videos and export chunked audio/transcripts"
+authors = [{ name = "Fuad" }]
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "pydub>=0.25",
+    "yt-dlp>=2024.4",
+    "webvtt-py>=0.4",
+    "requests>=2.31",
+]
+
+[project.optional-dependencies]
+extras = [
+    "brotlicffi",
+    "certifi",
+    "pyopenssl",
+    "pycryptodomex",
+    "websockets",
+]
+dev = [
+    "black>=24.0",
+    "ruff>=0.4",
+]
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
